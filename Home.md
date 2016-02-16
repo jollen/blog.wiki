@@ -1,0 +1,2 @@
+* 2016-02-15: [學習 Unikernel 與 Runtime.js (Part 1)](http://www.jollen.org/blog/2016/02/build-javascript-unikernel-from-scratch-part-1.html)
+* 2016-02-16: [學習 Unikernel 與 Runtime.js (Part 2)－Build Runtime.js VM Image](http://www.jollen.org/blog/2016/02/build-javascript-unikernel-from-scratch-part-2.html)
