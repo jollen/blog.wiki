@@ -18,5 +18,8 @@ Pulse Sensor Kit (with domestic USA Shipping), Software & Source Code, PDF User-
 
 * There are 82 backer at $38, and which is the highest percentage of all. The pledge is the same with the pledge above, except that it's with international shipping.
 
-|---:|---:|
-| ok | |
+Lessons:
+
+1. Separate domestic shipping pledge from international shipping pledge
+2. The pledge of an open source project consists (basically) of the kit, software and source code and user guide.
+3. Show your deep thanks for supporting your project. The "Special Thanks" example of this project.
