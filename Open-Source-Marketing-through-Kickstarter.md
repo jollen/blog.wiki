@@ -16,4 +16,7 @@ I was interested in marketing open source project through kickstarter. And I hav
 Pulse Sensor Kit (with domestic USA Shipping), Software & Source Code, PDF User-Guide, and "Special Thanks" on PulseSensor.com
 ```
 
-[2]https://www.kickstarter.com/projects/1342192419/pulse-sensor-an-open-source-heart-rate-sensor-that?ref=tag
+* There are 82 backer at $38, and which is the highest percentage of all. The pledge is the same with the pledge above, except that it's with international shipping.
+
+|:---|:---|
+| ok | |
