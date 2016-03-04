@@ -18,5 +18,5 @@ Pulse Sensor Kit (with domestic USA Shipping), Software & Source Code, PDF User-
 
 * There are 82 backer at $38, and which is the highest percentage of all. The pledge is the same with the pledge above, except that it's with international shipping.
 
-|---|---|
+|---:|---:|
 | ok | |
