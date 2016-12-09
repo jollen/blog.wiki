@@ -3,3 +3,4 @@
 ## Proof-of-Work
 
 * MOMENTUM - A MEMORY-HARD PROOF-OF-WORK VIA FINDING BIRTHDAY COLLISIONS, http://www.hashcash.org/papers/momentum.pdf
+* http://geongrid.org/images/uploads/csig11/IntroToDataIntensive_GSI11_Sinkovits.pdf
