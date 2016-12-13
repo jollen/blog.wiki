@@ -1,5 +1,9 @@
 關於 Blockchain 演算法的一些資源收集。
 
+## Tutorial
+
+* http://libbitcoin.dyne.org/doc/index.html
+
 ## Proof-of-Work
 
 * https://en.bitcoin.it/wiki/Proof_of_work
